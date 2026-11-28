@@ -34,7 +34,7 @@ https://t.me/androidryukimodsdiscussions/144433
 
 ## Download Links and Changelog
 
-v1.2.6 https://github.com/reiryuki/Sound-Enhancement-Sony-Xperia-10-Magisk-Module
+v1.2.6 https://move2link.co/8cf2337
 - Dolby Atmos:
   - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
   - Fix sepolicy denials in Android 17
