@@ -34,6 +34,11 @@ https://t.me/androidryukimodsdiscussions/144433
 
 ## Download Links and Changelog
 
+v1.2.6 https://github.com/reiryuki/Sound-Enhancement-Sony-Xperia-10-Magisk-Module
+- Dolby Atmos:
+  - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
+  - Fix sepolicy denials in Android 17
+
 v1.2.5 https://move2link.co/fb1a9ec
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Prepare /storage/emulated/"$UID"/Android/data/$PKG/ directories
@@ -82,13 +87,6 @@ v1.1.7
 - Exclude \*audio\*effects\*haptic\*.xml
 - Fix wrong file permissions in some ROMs
 
-v1.1.6
-- Dolby Atmos:
-  - Fix ZN7android8String16aSEOS0 function not found in some ROMs
-  - Add libutils.so as system_support
-  - Move DaxUI.apk 36dB to priv-app
-- Abort if failed to mount mirror system at installation
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -119,6 +117,8 @@ Possibility of bootloop or even softbrick or a service failure on Read-Only ROM 
 
 ## Optionals
 - https://t.me/ryukinotes/56
+- https://t.me/ryukinotes/8
+- https://t.me/ryukinotes/101
 - Global: https://t.me/ryukinotes/35
 - Stream: https://t.me/ryukinotes/52
 
